@@ -1,19 +1,19 @@
-vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@113.96.24.28:50473?remarks=电信-香港02b|CTCC-IEPL&udp=1
-vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@113.96.24.28:50861?remarks=电信-香港BGP02b|CTCC-IEPL&udp=1
-vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@27.44.143.241:1473?remarks=联通-香港03a|CUCC-IEPL&udp=1
-vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@27.44.143.241:1477?remarks=联通-AI&香港流媒体03a|CUCC-IEPL&udp=1
-vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@183.232.74.106:50861?remarks=移动-香港BGP01c|CMCC-IEPL&udp=1
-vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@183.232.74.106:50477?remarks=移动-AI&香港流媒体01c|CMCC-IEPL&udp=1
-vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@27.44.143.241:1861?remarks=联通-香港BGP03a|CUCC-IEPL&udp=1
-vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@183.232.74.106:50473?remarks=移动-香港01c|CMCC-IEPL&udp=1
+vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@113.96.24.28:50473#电信-香港02b|CTCC-IEPL&udp=1
+vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@113.96.24.28:50861#电信-香港BGP02b|CTCC-IEPL&udp=1
+vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@27.44.143.241:1473#联通-香港03a|CUCC-IEPL&udp=1
+vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@27.44.143.241:1477#联通-AI&香港流媒体03a|CUCC-IEPL&udp=1
+vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@183.232.74.106:50861#移动-香港BGP01c|CMCC-IEPL&udp=1
+vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@183.232.74.106:50477#移动-AI&香港流媒体01c|CMCC-IEPL&udp=1
+vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@27.44.143.241:1861#联通-香港BGP03a|CUCC-IEPL&udp=1
+vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@183.232.74.106:50473#移动-香港01c|CMCC-IEPL&udp=1
 ss://2022-blake3-aes-128-gcm:uyWXYYxUnxaUentAvSiJ5w==:MTc1MjM3MjgxMVR0SUxmcQ==#BLACKSTONE@150.242.80.129:10127?uot=1#🇭🇰 🄷 SS限TF使用
 ss://2022-blake3-aes-128-gcm:uyWXYYxUnxaUentAvSiJ5w==:MTc1MjM3MjgxMVR0SUxmcQ==#BLACKSTONE@180.188.34.160:27010?uot=1#🇭🇰 🄷 Hong Kong 01
 ss://2022-blake3-aes-128-gcm:uyWXYYxUnxaUentAvSiJ5w==:MTc1MjM3MjgxMVR0SUxmcQ==#BLACKSTONE@180.188.34.160:15028?uot=1#🇭🇰 🄷 巨魔可联系飞越
 trojan://0f57e406-df78-465b-8c23-bc07f9908d0e@vt-cow1-cn-7.bnmu1.com:40045?peer=vt-cow1-cn-7.bnmu1.com&plugin=obfs-local;obfs=websocket;obfs-host=;obfs-uri=/dl_media#香港 3
-vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@113.96.24.28:50477?remarks=电信-AI&香港流媒体02b|CTCC-IEPL&udp=1
+vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@113.96.24.28:50477#电信-AI&香港流媒体02b|CTCC-IEPL&udp=1
 ss://2022-blake3-aes-128-gcm:uyWXYYxUnxaUentAvSiJ5w==:MTc1MjM3MjgxMVR0SUxmcQ==#BLACKSTONE@xn.iotstacker.com:16240?uot=1#🇭🇰 🄷 Hong Kong 02
 trojan://0f57e406-df78-465b-8c23-bc07f9908d0e@vt-cow2-cn-1.bnmu1.com:40064?peer=vt-cow2-cn-1.bnmu1.com&plugin=obfs-local;obfs=websocket;obfs-host=;obfs-uri=/dl_media#香港1
-vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@27.44.143.241:1669?remarks=联通-台北03a|CUCC-IEPL&udp=1
+vless://auto:755e6775-649e-4c7d-847e-46e27964cb0d@27.44.143.241:1669#联通-台北03a|CUCC-IEPL&udp=1
 trojan://cbbc8323-aec1-4f53-a0f1-58545ba6bd9b@vt-coco2-cn-2.bnmu1.com:40005?peer=vt-coco2-cn-2.bnmu1.com&plugin=obfs-local;obfs=websocket;obfs-host=;obfs-uri=/dl_media#香港（电信专用）
 trojan://ef73ca2cf3d9cd0f04c8f448da8125c6@157.148.85.82:7080?allowInsecure=1&peer=www.yrtok.com#🇭🇰香港-尖沙咀
 trojan://DZRaKlyjjAR3pC40xS8EaZBgNO6nK3an9R7a39e6DeYAYIXpF8gFuqZSC33AC2TwuzSDD@levuioy.missionsec.us:443#🇨🇳 Taiwan
